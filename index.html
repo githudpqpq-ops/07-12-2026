@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный проект по публикации веб-сайтов: хостинг, домен, DNS, HTTPS и доступность.">
+  <meta name="theme-color" content="#101827">
+  <title>WebDeploy Lab — публикация веб-проектов</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="WebDeploy Lab — на главную"><span class="brand-mark">W</span><span>WebDeploy <b>Lab</b></span></a>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <a href="#theory">Теория</a><a href="#hosting">Хостинг</a><a href="#levels">Практика</a><a href="#checks">Проверка</a><a href="#about">О проекте</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse"></span> УЧЕБНЫЙ DEVOPS-ПРОЕКТ · 3.1.63</p>
+      <h1>От локального проекта<br><em>к сайту в интернете.</em></h1>
+      <p class="hero-lead">Разберём публикацию веб-проекта: выберем хостинг, поймём работу домена и DNS, проверим HTTPS и научимся контролировать доступность.</p>
+      <div class="hero-actions"><a class="button primary" href="#levels">Перейти к практике <span>↗</span></a><a class="button secondary" href="#theory">Изучить основы</a></div>
+      <div class="hero-meta"><span>90 минут · учебный модуль</span><span>HTML / CSS / JavaScript</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Схема публикации сайта">
+      <div class="visual-glow"></div><div class="browser-card">
+        <div class="browser-top"><i></i><i></i><i></i><span>https://your-site.example</span></div>
+        <div class="browser-content"><div class="mini-sidebar"></div><div class="mini-main"><div class="mini-label">DEPLOYMENT STATUS</div><div class="mini-status">Опубликовано <b>✓</b></div><div class="mini-line wide"></div><div class="mini-line"></div><div class="mini-grid"><i></i><i></i><i></i></div></div></div>
+      </div><div class="floating-chip chip-one">🔒 HTTPS active</div><div class="floating-chip chip-two">↗ DNS resolved</div>
+    </div>
+  </section>
+  <section class="stats wrap" aria-label="Ключевые понятия"><div><b>01</b><span>Хостинг</span></div><div><b>02</b><span>Домен</span></div><div><b>03</b><span>DNS</span></div><div><b>04</b><span>HTTPS</span></div><div><b>05</b><span>Доступность</span></div></section>
+  <section class="section wrap" id="theory">
+    <div class="section-heading"><div><p class="eyebrow">01 / ОСНОВЫ</p><h2>Публикация — это больше,<br>чем кнопка «Загрузить».</h2></div><p class="section-intro">Deployment переносит подготовленную версию проекта в среду, из которой пользователи могут открыть сайт через интернет.</p></div>
+    <div class="flow-grid"><article class="flow-card"><span class="step">01</span><div class="flow-icon">⌘</div><h3>Разработка</h3><p>HTML, CSS, JavaScript и ресурсы создаются и проверяются локально.</p></article><article class="flow-card"><span class="step">02</span><div class="flow-icon">⚙</div><h3>Сборка</h3><p>Подготавливается версия проекта, готовая к размещению. Для этого статического сайта сборка не требуется.</p></article><article class="flow-card"><span class="step">03</span><div class="flow-icon">☁</div><h3>Размещение</h3><p>Файлы публикуются на платформе хостинга и становятся доступны по публичному адресу.</p></article><article class="flow-card"><span class="step">04</span><div class="flow-icon">✓</div><h3>Проверка</h3><p>Проверяются открытие сайта, пути к ресурсам, HTTPS и корректность отображения.</p></article></div>
+  </section>
+  <section class="section dark-section" id="hosting"><div class="wrap"><div class="section-heading light"><div><p class="eyebrow">02 / ИНФРАСТРУКТУРА</p><h2>Выбираем размещение<br>под задачу проекта.</h2></div><p class="section-intro">Для статического сайта достаточно платформы, которая раздаёт HTML, CSS, JavaScript и изображения. Серверная логика потребовала бы другой среды.</p></div>
+  <div class="hosting-grid"><article class="hosting-card"><span class="hosting-tag">Просто начать</span><h3>Shared hosting</h3><p>Несколько сайтов используют ресурсы одного сервера. Удобно, но настройки и ресурсы ограничены.</p><small>Подходит: небольшим сайтам</small></article><article class="hosting-card featured"><span class="hosting-tag">Гибкая настройка</span><h3>VPS / VDS</h3><p>Виртуальный сервер с большим контролем. Требует администрирования, обновлений и настройки безопасности.</p><small>Подходит: приложениям с сервером</small></article><article class="hosting-card"><span class="hosting-tag">Масштабирование</span><h3>Cloud / PaaS</h3><p>Облачная или платформенная инфраструктура. Часто включает автоматизацию публикации и масштабирование.</p><small>Подходит: растущим проектам</small></article><article class="hosting-card"><span class="hosting-tag">Этот учебный проект</span><h3>GitHub Pages</h3><p>Публикация статических файлов из репозитория. Не исполняет серверный PHP или Node.js-код.</p><small>Подходит: HTML / CSS / JS</small></article></div>
+  <div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Решение проекта</th><th>Обоснование</th></tr></thead><tbody><tr><td>Тип проекта</td><td>Статический сайт</td><td>Нет серверной логики и базы данных</td></tr><tr><td>Хостинг</td><td>GitHub Pages</td><td>Публикует содержимое репозитория</td></tr><tr><td>Домен</td><td>Стандартный адрес Pages</td><td>Собственный домен для задания не обязателен</td></tr><tr><td>DNS</td><td>Управляется платформой</td><td>Для стандартного адреса ручная настройка не требуется</td></tr><tr><td>HTTPS</td><td>HTTPS платформы</td><td>Проверить после включения Pages</td></tr><tr><td>Ограничения</td><td>Статический контент</td><td>Нет серверных функций и приватных секретов</td></tr></tbody></table></div>
+  </div></section>
+  <section class="section wrap" id="levels"><div class="section-heading"><div><p class="eyebrow">03 / ТРИ УРОВНЯ ПРАКТИКИ</p><h2>От понимания —<br>к самостоятельной проверке.</h2></div><p class="section-intro">Три последовательных уровня раскрывают одну учебную задачу: подготовить сайт, опубликовать его и подтвердить результат.</p></div>
+  <div class="level-grid"><article class="level-card"><div class="level-top"><span>УРОВЕНЬ 01</span><span class="level-icon">◫</span></div><h3>Базовый</h3><p>Подготовить статический сайт и объяснить назначение ключевых компонентов публикации.</p><ul><li>Определить тип проекта</li><li>Различить домен и хостинг</li><li>Объяснить роль DNS и HTTPS</li></ul><a href="#checklist">Открыть чек-лист ↗</a></article><article class="level-card"><div class="level-top"><span>УРОВЕНЬ 02</span><span class="level-icon">⌁</span></div><h3>Средний</h3><p>Организовать публикацию файлов через репозиторий и автоматизированный процесс.</p><ul><li>Хранить исходники в Git</li><li>Настроить GitHub Pages workflow</li><li>Проверить публичный URL</li></ul><a href="#deployment">Инструкция публикации ↗</a></article><article class="level-card"><div class="level-top"><span>УРОВЕНЬ 03</span><span class="level-icon">◎</span></div><h3>Продвинутый</h3><p>Оценить устойчивость результата, ограничения платформы и безопасный порядок действий.</p><ul><li>Проверить HTTPS и ресурсы</li><li>Разобрать типовые ошибки</li><li>Сохранить доказательства</li></ul><a href="#checks">Перейти к проверке ↗</a></article></div></section>
+  <section class="section soft-section" id="deployment"><div class="wrap deployment-layout"><div><p class="eyebrow">04 / ПУБЛИКАЦИЯ</p><h2>Путь от GitHub<br>до опубликованного сайта.</h2><p class="section-intro">Workflow из репозитория автоматически размещает статические файлы в GitHub Pages после отправки изменений в основную ветку.</p><a class="button primary" href="https://github.com/githudpqpq-ops/07-12-2026" target="_blank" rel="noopener">Открыть репозиторий ↗</a></div><ol class="timeline"><li><b>Подготовить файлы</b><span>index.html, CSS, JavaScript и ресурсы.</span></li><li><b>Отправить изменения</b><span>Commit и push в ветку main.</span></li><li><b>Дождаться workflow</b><span>Проверить Actions: сборка и публикация.</span></li><li><b>Открыть Pages URL</b><span>Проверить сайт в браузере по HTTPS.</span></li></ol></div></section>
+  <section class="section wrap" id="checks"><div class="section-heading"><div><p class="eyebrow">05 / КОНТРОЛЬ КАЧЕСТВА</p><h2>Проверяем не только<br>внешний вид.</h2></div><p class="section-intro">Отметьте выполненные проверки. Состояние списка сохраняется в текущей вкладке браузера.</p></div>
+  <div class="check-panel" id="checklist"><div class="check-summary"><div><span class="eyebrow">ГОТОВНОСТЬ</span><h3><span id="progress-count">0</span> из 6 проверок</h3></div><div class="progress-track"><span id="progress-bar"></span></div></div><div class="check-list">
+  <label><input type="checkbox"><span><b>Главная страница открывается</b><small>Нет ошибки 404, содержимое отображается.</small></span></label>
+  <label><input type="checkbox"><span><b>CSS и JavaScript загружаются</b><small>Нет сломанных относительных путей и ошибок консоли.</small></span></label>
+  <label><input type="checkbox"><span><b>Адрес сайта корректен</b><small>Проверен URL опубликованного проекта.</small></span></label>
+  <label><input type="checkbox"><span><b>HTTPS работает</b><small>Браузер использует защищённое соединение.</small></span></label>
+  <label><input type="checkbox"><span><b>Адаптивность проверена</b><small>Страница читаема на узком экране.</small></span></label>
+  <label><input type="checkbox"><span><b>Workflow завершился успешно</b><small>В GitHub Actions нет ошибок публикации.</small></span></label></div><button class="text-button" id="reset-checks" type="button">Сбросить отметки ↺</button></div></section>
+  <section class="section faq-section"><div class="wrap"><p class="eyebrow">06 / РАЗБОР ОШИБОК</p><h2>Если что-то пошло не так.</h2><div class="faq-grid"><details><summary>Сайт показывает 404</summary><p>Проверьте, что Pages настроен на правильный источник, файл index.html находится в корне публикуемой директории, а workflow завершился успешно.</p></details><details><summary>CSS или изображения не загружаются</summary><p>Проверьте регистр символов в именах файлов и используйте относительные пути. На GitHub Pages адрес проекта может содержать имя репозитория.</p></details><details><summary>HTTPS ещё не активен</summary><p>Убедитесь, что публикация завершена и домен настроен корректно. Для нового DNS-имени учитывайте TTL и распространение записей. Не меняйте чужие DNS-записи.</p></details><details><summary>Изменения не появились</summary><p>Проверьте последний commit, ветку main и журнал GitHub Actions. Обновите страницу без кеша после успешного развертывания.</p></details></div></div></section>
+  <section class="section wrap" id="about"><div class="about-card"><div><p class="eyebrow">ИТОГ РАБОТЫ</p><h2>Публикация должна быть<br>понятной и проверяемой.</h2><p>В рамках учебной темы подготовлен статический проект, описаны варианты хостинга, домен, DNS, HTTPS, ограничения и порядок проверки. Фактический адрес Pages появится после успешного выполнения workflow и включения GitHub Pages.</p></div><div class="about-mark">WD<span>↗</span></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="#top"><span class="brand-mark">W</span><span>WebDeploy <b>Lab</b></span></a><span>Учебный проект · Тема 3.1.63</span><a href="https://github.com/githudpqpq-ops/07-12-2026" target="_blank" rel="noopener">GitHub repository ↗</a></div></footer>
+</body></html>
